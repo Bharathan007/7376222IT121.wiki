@@ -1,6 +1,6 @@
 Welcome to the 7376222IT121 wiki!
-                                                         One Credit - MEAN STACK Development 
-                                                                    10-12-2023
+                                                        
+One Credit - MEAN STACK Development (10-12-2023)
 
 1. Installing Node.js 
 
