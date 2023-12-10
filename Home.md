@@ -13,3 +13,5 @@ One Credit - MEAN STACK Development (10-12-2023)
    2. Execute node -v & nmp -v 
 
 ![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/f779afbd-f065-4677-a339-b805b90ef65c)
+
+3. Hello World in js
