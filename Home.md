@@ -2,6 +2,13 @@ Welcome to the 7376222IT121 wiki!
                                                         
 One Credit - MEAN STACK Development (10-12-2023)
 
-1. Installing Node.js 
+1. Github Basics
+   1.1 Repository Creation
+   1.2 Start a Wiki Page
+   1.3 Upload Task Details
+
+2. Node.js
+   2.1 Install Node.js
+   2.2 Execute node -v & nmp -v
 
 ![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/f779afbd-f065-4677-a339-b805b90ef65c)
