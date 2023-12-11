@@ -39,5 +39,25 @@ One Credit - MEAN STACK Development (10-12-2023)
 ![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/983766b4-f46b-4e09-8ae4-5fef0c57c241)
 
 
+3. Angular Project
+   1. Create a Directory named "2_angular"
+   2. Open the Terminal and Install Angular CLI using "npm install -g @angular/cli"
+   3. Create another directory using "ng new DirectoryName " (ng new 7376222IT121)
+   4. Switch to the new directory using the cd command
+   5. Use ng serve to Build the app
+   6. Use localhost:4200 to check your output
+
+***Building the Application ***
+
+![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/69c6e15b-07c8-42ce-83ee-76d21eff7ec7)
+
+***Output***
+
+![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/5814f604-5a0f-42b7-bcdf-10eb46739155)
+
+
+
+
+
 
 
