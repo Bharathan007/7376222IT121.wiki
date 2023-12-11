@@ -56,6 +56,26 @@ One Credit - MEAN STACK Development (10-12-2023)
 ![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/5814f604-5a0f-42b7-bcdf-10eb46739155)
 
 
+3. ExpressJs
+   1. Create a Directory named "3_ExpressJs"
+   2. Switch to the new directory using the cd command
+   3. Open the Terminal and Install "npm install express --save"
+   4. Use the npm init command
+   5. Create a file index.js and write the code
+   6. Use node index.js to check your output
+
+***Executing the Code***
+
+![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/529ddac0-5784-4c69-b47c-7411db9cc633)
+
+***Output***
+
+![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/4c60059a-bab6-468c-ad12-553a090d2cb5)
+
+
+
+
+
 
 
 
