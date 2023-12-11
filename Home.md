@@ -14,11 +14,12 @@ One Credit - MEAN STACK Development (10-12-2023)
    1. Repository Creation
    2. Start a Wiki Page
    3. Upload Task Details
+   4. Keep Track of your record
    
 
 2. Node.js
    1. Install Node.js
-   2. Execute node -v & nmp -v 
+   2. Execute node -v & npm -v 
 
 ![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/f779afbd-f065-4677-a339-b805b90ef65c)
 
