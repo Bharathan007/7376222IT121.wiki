@@ -24,3 +24,6 @@ One Credit - MEAN STACK Development (10-12-2023)
 ![image](https://github.com/Bharathan007/7376222IT121/assets/65498696/f779afbd-f065-4677-a339-b805b90ef65c)
 
 3. Hello World in js
+   1. Launch Visual Studio Code
+   2. Create a Directory named "1_nodejs"
+   3. Create a file named "index.js"
