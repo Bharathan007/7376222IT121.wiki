@@ -1,16 +1,14 @@
-i Will edit this within today 12:00 am  😊
-
-
-
-
-
-
-
-
-
 Welcome to the 7376222IT121 wiki!
                                                         
 One Credit - MEAN STACK Development (10-12-2023)
+
+M-MongoDB
+E-Express.js
+A-Angular
+N-Node.js
+
+![Mean](https://github.com/Bharathan007/7376222IT121/assets/65498696/4b6ffa16-a34b-4bbf-afc0-b5abfb72becb)
+
 
 1. Github Basics
    1. Repository Creation
